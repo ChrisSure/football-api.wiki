@@ -18,7 +18,7 @@ updated: Date
 UsersProjects:
 id: unique primary
 user_id: foreignKey to users id
-project_id: foreignKey to project id
+project_id: foreignKey to projects id
 
 Sources:
 id: unique primary
@@ -31,14 +31,27 @@ updated: Date
 
 ProjectsSorces:
 id: unique primary
-project_id: foreignKey to project id
-source_id: foreignKey to source id
+project_id: foreignKey to projects id
+source_id: foreignKey to sources id
+
+Consumers:
+id: unique primary
+title: varchar 255
+key: varchar 50
+status: Enum [new, active, stopped]
+created: Date
+updated: Date
+
+ProjectsConsumers:
+id: unique primary
+project_id: foreignKey to projects id
+consumer_id: foreignKey to consumers id
 
 Articles:
 id: unique primary
 title: varchar 1024
-project_id: foreignKey to project id
-source_id: foreignKey to source id
+project_id: foreignKey to projects id
+source_id: foreignKey to sources id
 image: varchar 512
 status: Enum [new, published]
 created: Date
