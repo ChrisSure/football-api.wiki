@@ -9,7 +9,7 @@ updated: Date
 
 Projects:
 id: unique primary
-name: varchar 255
+title: varchar 255
 description: varchar 1024
 status: Enum [new, active, stopped]
 created: Date
@@ -22,7 +22,7 @@ project_id: foreignKey to project id
 
 Sources:
 id: unique primary
-name: varchar 255
+title: varchar 255
 url: varchar 512
 key: varchar 50
 status: Enum [new, active, stopped]
