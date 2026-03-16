@@ -37,6 +37,7 @@ source_id: foreignKey to source id
 Articles:
 id: unique primary
 title: varchar 1024
+project_id: foreignKey to project id
 source_id: foreignKey to source id
 image: varchar 512
 status: Enum [new, published]
