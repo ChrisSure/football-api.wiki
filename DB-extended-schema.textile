@@ -1,10 +1,32 @@
 
-User:
+Users:
 id: unique primary
-name: varchar 100
+name: varchar 255
 password: varchar 255
 status: Enum [new, active, stopped]
 created: Date
 updated: Date
-last_login: Date
+
+Projects:
+id: unique primary
+name: varchar 255
+description: varchar 1000
+status: Enum [new, active, stopped]
+created: Date
+updated: Date
+
+UsersProjects:
+id: unique primary
+user_id: foreignKey to users id
+project_id: foreignKey to project id
+
+Sources:
+id: unique primary
+
+
+
+
+
+
+
 
