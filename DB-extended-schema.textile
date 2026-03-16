@@ -1,0 +1,10 @@
+
+User:
+id: unique primary
+name: varchar 100
+password: varchar 255
+status: Enum [new, active, stopped]
+created: Date
+updated: Date
+last_login: Date
+
