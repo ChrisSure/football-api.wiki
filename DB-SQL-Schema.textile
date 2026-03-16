@@ -1,6 +1,6 @@
 -- Create database
-CREATE DATABASE IF NOT EXISTS football_api;
-USE football_api;
+CREATE DATABASE IF NOT EXISTS efootball;
+USE efootball;
 
 -- Users table
 CREATE TABLE users (
